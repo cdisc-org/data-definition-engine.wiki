@@ -1,6 +1,6 @@
 * [Home](https://github.com/cdisc-org/data-definition-engine/wiki)
 * [360i]
-* [Using Git and GitHub]
+* Using Git and GitHub
   * [Helpful Commands](https://github.com/cdisc-org/data-definition-engine/wiki/Git-Helpful-Commands)
   * [Submodules](https://github.com/cdisc-org/data-definition-engine/wiki/Git-Submodules)
   * [Contributing to a Repository](https://github.com/cdisc-org/data-definition-engine/wiki/Contributing-to-a-GitHub-Repository)
