@@ -2,6 +2,8 @@
 
 It is important that all developers contributing to a repository follow similar processes.
 
+This page will use command-line Git.  Another page will be created to demonstrate using extensions in VS Code to simplify the process.
+
 ## Best Practices
 
 1. Install git in your environment.  MacOS:
