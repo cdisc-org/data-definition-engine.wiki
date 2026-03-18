@@ -5,6 +5,7 @@
   * [Helpful Commands](https://github.com/cdisc-org/data-definition-engine/wiki/Git-Helpful-Commands)
   * [Submodules](https://github.com/cdisc-org/data-definition-engine/wiki/Git-Submodules)
   * [Contributing to a Repository](https://github.com/cdisc-org/data-definition-engine/wiki/Contributing-to-a-GitHub-Repository)
+  * [Something Went Wrong](https://github.com/cdisc-org/data-definition-engine/wiki/Something-Went-Wrong)
   * [Securing Pull Requests](https://github.com/cdisc-org/data-definition-engine/wiki/GitHub-Pull-Requests)
   * [Security Settings](https://github.com/cdisc-org/data-definition-engine/wiki/GitHub-Security-Settings)
   * [Workflows](https://github.com/cdisc-org/data-definition-engine/wiki/GitHub-Workflows)
