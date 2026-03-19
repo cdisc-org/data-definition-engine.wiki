@@ -11,3 +11,5 @@
   * [Workflows](https://github.com/cdisc-org/data-definition-engine/wiki/GitHub-Workflows)
   * [Pro Git Book](https://github.com/cdisc-org/data-definition-engine/wiki/Pro-Git)
   * [Dependabot](https://github.com/cdisc-org/data-definition-engine/wiki/Using-Dependabot-to-Identify-Vulnerabilities-in-GitHub-Repository)
+* Appendix
+  * [Getting started with using the define‐json repo](https://github.com/cdisc-org/data-definition-engine/wiki/Getting-started-with-using-the-define%E2%80%90json-repo)
