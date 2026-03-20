@@ -26,3 +26,6 @@ make install
 ```bash
 make help
 ```
+
+## Footnote
+- If you need to uninstall dependencies for any reason, run `poetry env remove --all`
