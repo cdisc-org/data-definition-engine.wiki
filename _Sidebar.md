@@ -2,6 +2,7 @@
 * [360i](https://github.com/cdisc-org/data-definition-engine/wiki/360i)
   * [Google Colab Notebooks](https://github.com/cdisc-org/data-definition-engine/wiki/Google-Colab)
 * Using Git and GitHub
+  * [Git Beginner's Guide](https://github.com/cdisc-org/data-definition-engine/wiki/Git-Beginner's-Guide)
   * [Helpful Commands](https://github.com/cdisc-org/data-definition-engine/wiki/Git-Helpful-Commands)
   * [Submodules](https://github.com/cdisc-org/data-definition-engine/wiki/Git-Submodules)
   * [Contributing to a Repository](https://github.com/cdisc-org/data-definition-engine/wiki/Contributing-to-a-GitHub-Repository)
