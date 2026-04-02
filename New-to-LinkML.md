@@ -1,0 +1,1 @@
+If you are new to LinkML, there is a thorough tutorial available here: https://linkml.io/linkml/intro/tutorial.html
