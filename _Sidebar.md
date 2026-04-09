@@ -15,7 +15,7 @@
   * [Pro Git Book](https://github.com/cdisc-org/data-definition-engine/wiki/Pro-Git)
   * [Dependabot](https://github.com/cdisc-org/data-definition-engine/wiki/Using-Dependabot-to-Identify-Vulnerabilities-in-GitHub-Repository)
 * Appendix
-  * [Glossary](https://github.com/cdisc-org/data-definition-engine/blob/main/documents/glossary.md)
+  * [Glossary](https://github.com/cdisc-org/data-definition-engine/wiki/Glossary)
   * [New to LinkML](https://github.com/cdisc-org/data-definition-engine/wiki/New-to-LinkML)
   * [Define-JSON Documentation](https://github.com/cdisc-org/data-definition-engine/wiki/Define%E2%80%90JSON-Documentation)
   * [Getting started with using the define‐json repo](https://github.com/cdisc-org/data-definition-engine/wiki/Getting-started-with-using-the-define%E2%80%90json-repo)
