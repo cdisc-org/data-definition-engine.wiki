@@ -2,7 +2,7 @@
 * [Vision](https://github.com/cdisc-org/data-definition-engine/wiki/Vision)
 * [360i](https://github.com/cdisc-org/data-definition-engine/wiki/360i)
   * [Google Colab Notebooks](https://github.com/cdisc-org/data-definition-engine/wiki/Google-Colab)
-* [DSS]()
+* [Define-JSON]()
   * [Getting Started](https://github.com/cdisc-org/data-definition-engine/wiki/define-json-introduction)
   * [Advanced Developer's Guide](https://github.com/cdisc-org/data-definition-engine/wiki/define-json-technical-guide)
 * [Using Git and GitHub]()
