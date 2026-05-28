@@ -92,7 +92,7 @@ These changes can now be _Pushed_ to the GitHub repository.
 7. Synchronize changes with the GitHUb repository (this _pushes_ your branch and changes to GitHub):
 
 ```BASH
-% git push
+% git push origin {branch_name}
 ```
 
 You may be prompted for a location to which to push the local branch.
