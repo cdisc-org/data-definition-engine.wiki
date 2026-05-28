@@ -20,7 +20,7 @@
     * [Securing Pull Requests](https://github.com/cdisc-org/data-definition-engine/wiki/GitHub-Pull-Requests)
     * [Security Settings](https://github.com/cdisc-org/data-definition-engine/wiki/GitHub-Security-Settings)
     * [Dependabot](https://github.com/cdisc-org/data-definition-engine/wiki/Using-Dependabot-to-Identify-Vulnerabilities-in-GitHub-Repository)
-* [Appendix](https://github.com/cdisc-org/data-definition-engine/wiki/appendix.md)
+* [Appendix](https://github.com/cdisc-org/data-definition-engine/wiki/appendix)
   * [Glossary](https://github.com/cdisc-org/data-definition-engine/wiki/Glossary)
   * [New to LinkML](https://github.com/cdisc-org/data-definition-engine/wiki/New-to-LinkML)
   * [Define-JSON Documentation](https://github.com/cdisc-org/data-definition-engine/wiki/Define%E2%80%90JSON-Documentation)
