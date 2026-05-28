@@ -4,7 +4,7 @@ No user can merge into the MAIN branch.
 
 Another user must review a Pull Request and accept the proposed changes are merged with the target branch or MAIN.
 
-<img width="1904" height="693" alt="image" src="https://github.com/user-attachments/assets/fad93992-bb10-4039-9160-f3be119fe4c0" />
+<img alt="image" src="https://github.com/user-attachments/assets/fad93992-bb10-4039-9160-f3be119fe4c0" />
 
 Listed below are a set of rules that serve as a good starting point.
 
