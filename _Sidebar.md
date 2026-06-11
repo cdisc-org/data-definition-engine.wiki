@@ -3,6 +3,7 @@
 * [360i](https://github.com/cdisc-org/data-definition-engine/wiki/360i)
   * [Google Colab Notebooks](https://github.com/cdisc-org/data-definition-engine/wiki/Google-Colab)
 * [DDS](https://github.com/cdisc-org/data-definition-engine/wiki/define-json)
+  * [DDS and relationship with Define.JSON](https://github.com/cdisc-org/data-definition-engine/wiki/DDS-or-Define.JSON)
   * [Getting Started](https://github.com/cdisc-org/data-definition-engine/wiki/define-json-introduction)
   * [Advanced Developer's Guide](https://github.com/cdisc-org/data-definition-engine/wiki/define-json-technical-guide)
 * [Using Git and GitHub](https://github.com/cdisc-org/data-definition-engine/wiki/using-git-github)
