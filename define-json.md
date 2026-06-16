@@ -4,4 +4,4 @@ These pages introduce the user to the Define.JSON model and provide advanced dev
 
 Original documentation can be found here: https://temeta.github.io/define-json/
 
-**Note**: Define.JSON has been copied and renamed to DDS (Data Definition Specification), and the model is further developed at: [https://github.com/cdisc-org/DataExchange-DDS](https://github.com/cdisc-org/DataExchange-DDS).
+**Note**: Define.JSON has been copied and renamed to DDS (Data Definition Specification). For 360i the model is further developed at: [https://github.com/cdisc-org/DataExchange-DDS](https://github.com/cdisc-org/DataExchange-DDS).
