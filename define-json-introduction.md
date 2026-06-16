@@ -1,3 +1,6 @@
+**Note**: The Define.JSON model has been copied and renamed to DDS (Data Definition Specification). For 360i the model is further developed at: [https://github.com/cdisc-org/DataExchange-DDS](https://github.com/cdisc-org/DataExchange-DDS).
+
+
 # Define-JSON: Introduction to the Data Model
 
 > *"Don't send data without its Definition"*
